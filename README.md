@@ -22,13 +22,12 @@ Built for **AGAI-03 Assignment 1 – Website-Specific RAG Chatbot using Scraping
 ## Repository Structure
 
 ```
-pandas-rag-chatbot/
+pandas-rag-ebokenheide/
 ├── app.py                        # Streamlit main application ← run this
 ├── config.py                     # Central settings: paths, thresholds, models
 ├── requirements.txt              # Python dependencies
 ├── .gitignore
-├── project_report.docx           # Project report (source)
-├── report.pdf                    # Project report (PDF deliverable)
+├── Project_Report.pdf            # Project report
 │
 ├── src/
 │   ├── scraper.py                # Web scraper (requests + BeautifulSoup4 + lxml)
@@ -67,8 +66,8 @@ pandas-rag-chatbot/
 ### 1. Clone & install dependencies
 
 ```bash
-git clone https://github.com/eboekenh/pandas-rag-chatbot.git
-cd pandas-rag-chatbot
+git clone https://github.com/eboekenh/pandas-rag-ebokenheide.git
+cd pandas-rag-ebokenheide
 python -m venv .venv
 source .venv/bin/activate      # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
