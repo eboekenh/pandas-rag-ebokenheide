@@ -113,7 +113,7 @@ Downloads and cleans 23 pages from `pandas.pydata.org/docs/user_guide/` into `da
 python -m src.qa_generator
 ```
 
-Saves Q&A pairs to `data/processed/qa_dataset_ollama.csv` (columns: `question`, `answer`, `source_page`).
+Saves Q&A pairs to `data/processed/qa_dataset_ollama.csv` (columns: `question`, `answer`, `source_page`). The run resumes where it stopped, so pages that are already in the file are skipped. Delete the file first to generate everything again.
 
 ### Step 3 – Build vector stores
 

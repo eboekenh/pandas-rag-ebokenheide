@@ -212,8 +212,8 @@ def run_qa_generator(raw_dir: str = None, out_path: str = None) -> None:
     if raw_dir is None:
         raw_dir = RAW_DATA_DIR
     if out_path is None:
-        # Save to a separate file so the original dataset is not overwritten
-        out_path = QA_DATASET_PATH.replace(".csv", "_ollama.csv")
+        # The same file that vector_store.py indexes
+        out_path = QA_DATASET_PATH
 
     pages = load_raw_pages(raw_dir)
 
