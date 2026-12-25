@@ -9,3 +9,6 @@ streamlit==1.36.0
 pandas==2.2.2
 python-dotenv==1.0.1
 tqdm==4.66.4
+numpy<2
+transformers==4.44.2
+huggingface_hub<0.25
