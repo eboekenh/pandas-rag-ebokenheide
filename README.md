@@ -2,6 +2,8 @@
 
 A **Retrieval-Augmented Generation (RAG) chatbot** that answers questions about the official [pandas User Guide](https://pandas.pydata.org/docs/user_guide/index.html) using a fully local [Ollama](https://ollama.com) pipeline — no cloud API keys required.
 
+**Live demo:** [ecems-pandas-rag-chatbot.streamlit.app](https://ecems-pandas-rag-chatbot.streamlit.app). It shows the retrieval without a language model: the stored answer or the closest passages, with source and score. The full version below runs locally with Ollama.
+
 Built for **AGAI-03 Assignment 1 – Website-Specific RAG Chatbot using Scraping + Hybrid Retrieval**.
 
 ---
