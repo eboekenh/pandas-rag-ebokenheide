@@ -285,6 +285,30 @@ class OllamaChatbot:
             "matched_question": meta["matched_question"],
         }
 
+    def answer_without_llm(self, query: str) -> tuple[str, dict]:
+        """Answer from retrieval only, for the hosted demo without a language model.
+
+        Returns the stored answer of the best Q&A match, or the closest passages
+        of the documentation when no stored question is similar enough.
+        """
+        messages, meta = self.prepare(query, memory=[])
+        if messages is None:
+            return "I don't have enough information about that in the pandas documentation.", meta
+
+        retrieval = self.retriever.retrieve(query)
+        if retrieval["mode"] == "qa_match":
+            return retrieval["answer"], meta
+
+        passages = [
+            f"**Passage {i}**\n\n```text\n{doc.page_content[:700].strip()}\n```"
+            for i, doc in enumerate(retrieval["context_docs"][:3], 1)
+        ]
+        intro = (
+            "No stored question is similar enough, so these are the closest passages "
+            "of the documentation. With a language model they would become one answer."
+        )
+        return "\n\n".join([intro, *passages]), meta
+
     def reset_memory(self) -> None:
         """Clear the conversation memory."""
         self.memory = []
