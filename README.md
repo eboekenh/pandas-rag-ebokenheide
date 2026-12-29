@@ -36,7 +36,8 @@ pandas-rag-ebokenheide/
 │   ├── qa_generator.py           # Synthetic Q&A generator (local Ollama)
 │   ├── vector_store.py           # ChromaDB indexing (docs + Q&A collections)
 │   ├── retriever.py              # HybridRetriever with two-stage logic
-│   └── chatbot.py                # OllamaChatbot orchestrator with memory
+│   ├── chatbot.py                # OllamaChatbot orchestrator with memory
+│   └── language.py               # English and German interface texts
 │
 ├── data/
 │   ├── raw/                      # 23 scraped .txt files (one per pandas page)
