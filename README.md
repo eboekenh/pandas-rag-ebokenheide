@@ -260,6 +260,7 @@ All settings live in `config.py`:
 - Static dataset — no automatic update when pandas releases a new version
 - Local Ollama inference is slower than cloud APIs 
 - Hybrid threshold (0.6) was set empirically; formal optimisation would require a labelled eval set
+- The stored answers were written by a model. Seven that named wrong parameters or functions were corrected by hand; the rest were not reviewed one by one
 - Coverage limited to 23 selected User Guide pages; API Reference not included
 - In-memory conversation history — lost on page refresh
 
