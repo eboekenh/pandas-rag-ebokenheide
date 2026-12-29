@@ -2,7 +2,7 @@
 
 A **Retrieval-Augmented Generation (RAG) chatbot** that answers questions about the official [pandas User Guide](https://pandas.pydata.org/docs/user_guide/index.html) using a fully local [Ollama](https://ollama.com) pipeline — no cloud API keys required.
 
-**Live demo:** [ecems-pandas-rag-chatbot.streamlit.app](https://ecems-pandas-rag-chatbot.streamlit.app). The interface is available in English and German, questions and answers are in English. It shows the retrieval without a language model: the stored answer or the closest passages, with source and score. The full version below runs locally with Ollama.
+**Live demo:** [ecems-pandas-rag-chatbot.streamlit.app](https://ecems-pandas-rag-chatbot.streamlit.app). It shows the retrieval without a language model: the stored answer or the closest passages, with source and score. The full version below runs locally with Ollama.
 
 Built for **AGAI-03 Assignment 1 – Website-Specific RAG Chatbot using Scraping + Hybrid Retrieval**.
 
@@ -36,8 +36,7 @@ pandas-rag-ebokenheide/
 │   ├── qa_generator.py           # Synthetic Q&A generator (local Ollama)
 │   ├── vector_store.py           # ChromaDB indexing (docs + Q&A collections)
 │   ├── retriever.py              # HybridRetriever with two-stage logic
-│   ├── chatbot.py                # OllamaChatbot orchestrator with memory
-│   └── language.py               # English and German interface texts
+│   └── chatbot.py                # OllamaChatbot orchestrator with memory
 │
 ├── data/
 │   ├── raw/                      # 23 scraped .txt files (one per pandas page)
