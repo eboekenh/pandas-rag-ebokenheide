@@ -4,6 +4,8 @@ A **Retrieval-Augmented Generation (RAG) chatbot** that answers questions about 
 
 **Live demo:** [ecems-pandas-rag-chatbot.streamlit.app](https://ecems-pandas-rag-chatbot.streamlit.app). It shows the retrieval without a language model: the stored answer or the closest passages, with source and score. The full version below runs locally with Ollama.
 
+> **Demo asleep?** Streamlit puts the app to sleep after 12 hours without visitors. Click **"Yes, get this app back up!"** and it opens after a short wait.
+
 Built for **AGAI-03 Assignment 1 – Website-Specific RAG Chatbot using Scraping + Hybrid Retrieval**.
 
 ---
